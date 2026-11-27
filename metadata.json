@@ -1,0 +1,6 @@
+{
+  "name": "Nestroflox",
+  "description": "Nestroflox Enterprise Studio with VIP verification, 4K Reels, 3D Story Camera, Voice & PIN Anti-Intruder Chat Lock, Meta Facebook Login, Agora calling, and Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
